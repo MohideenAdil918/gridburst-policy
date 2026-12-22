@@ -570,7 +570,7 @@
         <div class="brand-left">
           <div class="app-icon-wrapper">
             <img src="icon.webp" alt="GridBurst App Icon" class="app-icon" onerror="this.src='https://raw.githubusercontent.com/MohideenAdil918/gridburst/master/gridburst_android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp';">
-            <span class="icon-badge">100% Offline</span>
+            <span class="icon-badge">Offline-first</span>
           </div>
           <div class="app-title-group">
             <h1>Grid<span class="burst-text">Burst!</span> Privacy Policy</h1>
@@ -601,6 +601,7 @@
       <a href="#admob-third-parties" class="nav-pill">📢 Ads & SDKs</a>
       <a href="#children" class="nav-pill">🧸 Children's Privacy</a>
       <a href="#account-deletion" class="nav-pill">🗑️ Data Deletion</a>
+      <a href="delete-account.html" class="nav-pill">🧹 Delete My Account</a>
       <a href="#rights" class="nav-pill">⚖️ Your Rights</a>
       <a href="#contact" class="nav-pill">📬 Contact Us</a>
     </nav>
@@ -619,7 +620,7 @@
         <strong>💡 Key Privacy Principle:</strong> We do not sell your personal data. We do not track you across unrelated third-party apps. Any data handled is strictly used to deliver gameplay, ensure fair high-score verification, and display advertisements through trusted industry partners (Google AdMob).
       </div>
       <p>
-        <em>Effective Date: October 26, 2026 • Last Updated: October 26, 2026</em>
+        <em>Effective Date: October 26, 2026 • Last Updated: December 22, 2026</em>
       </p>
     </section>
 
@@ -629,7 +630,7 @@
 
       <h3>A. Information You Provide Directly</h3>
       <ul>
-        <li><strong>Optional Google Sign-In:</strong> If you choose to link your Google Account for cross-device cloud sync and global leaderboards, we receive your public display name, email address, and avatar URL via Google Credential Manager.</li>
+        <li><strong>Optional Google Sign-In:</strong> If you choose to link your Google Account for cross-device cloud sync and global leaderboards, Google shares your account ID, display name and email address with GridBurst through Google Credential Manager. We store only your Google account ID (to recognise you on other devices) and your display name (as your leaderboard name). We do not store your email address.</li>
         <li><strong>Customer Support Inquiries:</strong> If you email our support team, we receive your email address and any feedback or bug descriptions you choose to submit.</li>
       </ul>
 
@@ -642,6 +643,9 @@
         <li>Inventory counts of power-up tools (Eraser, Rotate, Bomb, Refresh).</li>
         <li>Sound, vibration, theme settings, and VIP/ad-free unlocked state.</li>
       </ul>
+      <p>
+        A copy of your progress (scores, tools, coins, levels and settings) is also kept on our server under a random player ID, so leaderboards work and your progress can be restored. You do not need to create an account for this.
+      </p>
 
       <h3>C. Information Automatically Processed</h3>
       <div class="data-table-wrapper">
@@ -669,6 +673,31 @@
               <td>Total game moves, final score hash, run elapsed duration.</td>
               <td>Validated by our serverless Cloudflare Edge Worker to prevent fraudulent leaderboard scores.</td>
             </tr>
+            <tr>
+              <td><strong>Player ID</strong></td>
+              <td>A random player ID created on first launch. It is not linked to your device or advertising ID.</td>
+              <td>Keep your progress and prevent reward abuse.</td>
+            </tr>
+            <tr>
+              <td><strong>Country</strong></td>
+              <td>The country you select in the app (default: your region).</td>
+              <td>Country leaderboards.</td>
+            </tr>
+            <tr>
+              <td><strong>Gameplay &amp; Ad Statistics</strong></td>
+              <td>Game length, score, moves, tools used, whether a revive was offered or used, and which ads were requested, shown or completed. No advertising ID is stored with these.</td>
+              <td>Balance difficulty, fix bugs, and decide how often ads appear.</td>
+            </tr>
+            <tr>
+              <td><strong>Purchase Records</strong></td>
+              <td>The product bought and the Google Play purchase token.</td>
+              <td>Verify purchases with Google Play and restore them on your account.</td>
+            </tr>
+            <tr>
+              <td><strong>Hashed IP Address</strong></td>
+              <td>A one-way hash of your IP address, stored only when a score fails cheat checks.</td>
+              <td>Detect repeated cheating. The raw IP address is not stored.</td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -687,6 +716,7 @@
       </p>
       <ul>
         <li>AdMob may collect advertising identifiers, IP addresses, and diagnostic crash data to serve contextually relevant ads and prevent click fraud.</li>
+        <li>In the European Economic Area, the UK and Switzerland, GridBurst asks for your consent through Google's consent form before showing personalized ads. You can change your choice later in the app's settings.</li>
         <li>You can manage or opt out of personalized advertising at any time on your Android device: <em>Settings > Google > Ads > Delete or Reset Advertising ID</em>.</li>
         <li>
           Learn more:
@@ -726,11 +756,12 @@
         <strong>Google Play Policy Compliance:</strong> You have the unconditional right to request the deletion of all data associated with your game account at any time.
       </div>
       <p>
-        Because GridBurst does not require account creation, most data is stored exclusively on your own phone. Here is how you can erase everything:
+        GridBurst does not require you to create an account, but a profile linked to a random player ID (and your Google account, if you signed in) is kept on our server. Here is how you can erase everything:
       </p>
       <ul>
         <li><strong>On Your Device:</strong> Simply uninstall the app or go to <em>Android Settings > Apps > GridBurst > Storage & Cache > Clear Storage</em>. This immediately erases all scores, offline saves, and settings.</li>
-        <li><strong>Cloud Leaderboards & Synced Profiles:</strong> To delete any synced leaderboard scores, Google-linked cloud profiles, or support records from our database, send an email to <a href="mailto:adildrags@gmail.com">adildrags@gmail.com</a> with the subject line <code>"Delete My GridBurst Data"</code>. We process all deletion requests within <strong>48 hours</strong>.</li>
+        <li><strong>Cloud Leaderboards & Synced Profiles:</strong> To delete any synced leaderboard scores, Google-linked cloud profiles, or support records from our database, send an email to <a href="mailto:adildrags@gmail.com">adildrags@gmail.com</a> with the subject line <code>"Delete My GridBurst Data"</code>. Full steps are on our <a href="delete-account.html">account deletion page</a>. We delete your profile, scores, inventory, gameplay and ad statistics, and purchase records within <strong>30 days</strong>.</li>
+        <li><strong>Retention:</strong> Server data is kept until you ask us to delete it, or until the game's service is shut down.</li>
       </ul>
     </section>
 
@@ -775,7 +806,7 @@
           <span>✉️ <strong>Official Privacy Email:</strong> <a href="mailto:adildrags@gmail.com">adildrags@gmail.com</a></span>
         </div>
         <div class="contact-item">
-          <span>🌐 <strong>GitHub Repository:</strong> <a href="https://github.com/MohideenAdil918/gridburst" target="_blank" rel="noopener">MohideenAdil918/gridburst</a></span>
+          <span>🌐 <strong>Website:</strong> <a href="https://mohideenadil918.github.io/gridburst-policy/">mohideenadil918.github.io/gridburst-policy</a></span>
         </div>
       </div>
     </section>
